@@ -1,0 +1,8 @@
+This repository holds a patch against SGLang (https://github.com/sgl-project/sglang),
+commit 297e54fd (v0.5.23), Copyright SGLang Team, Apache License 2.0.
+
+The patch keeps the copyright and license notices of the code it changes or ports,
+including notices for code under Copyright (c) Microsoft Corporation.
+
+Upstream work used in the patch: SGLang pull requests #50800, #50799, #50802, #50051,
+#50084, #45895 and #50432, and the token-split algorithm of vLLM pull request #63722.

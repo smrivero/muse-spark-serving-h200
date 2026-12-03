@@ -1,0 +1,19 @@
+--tp-size 8
+--ep-size 8
+--quantization modelopt_fp4
+--moe-runner-backend nvfp4_w4a16_sm90
+--mem-fraction-static 0.85
+--speculative-algorithm DFLASH
+--speculative-num-draft-tokens 8
+--speculative-draft-attention-backend fa4
+--mm-feature-transport cpu
+--hicache-size 132
+--chunked-prefill-size 16384
+--context-length 131072
+--enable-cache-report
+--incremental-streaming-output
+--random-seed 1234
+--max-running-requests 32
+--cuda-graph-max-bs-decode 32
+--enable-layernorm-sp
+--swa-full-tokens-ratio 0.15
